@@ -1,0 +1,1 @@
+Fix changing default post visibility in settings failing with an error (nested profile options were sent as "[object Object]")
