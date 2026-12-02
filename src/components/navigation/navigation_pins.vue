@@ -43,7 +43,8 @@
 .NavigationPins {
   display: flex;
   flex-wrap: wrap;
-  height: var(--panel-header-height);
+  height: 100%;
+  min-height: 1em;
 
   &.alert-dot-notification {
     background-color: var(--badgeNotification);
