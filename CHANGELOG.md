@@ -3,6 +3,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2.11.5
+### Fixed
+- Timelines load again when the server sends Mastodon-style quotes.
+- Fix changing default post visibility in settings failing with an error (nested profile options were sent as "[object Object]")
+
 ## 2.11.4
 ### Fixed
 - Fix legacy settings migration being discarded after it ran.
