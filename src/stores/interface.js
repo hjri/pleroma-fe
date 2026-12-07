@@ -878,15 +878,18 @@ export const useInterfaceStore = defineStore('interface', {
             }),
         )
 
-        const allPalettes =
-          Object.keys(stylePalettes).length > 0
-            ? stylePalettes
-            : useInstanceStore().palettesIndex
+        const allPalettes = {
+          ...stylePalettes,
+          ...useInstanceStore().palettesIndex
+        }
 
         const defaultPalette = (() => {
           if (this.prefersDarkMode === null) return null
           const matchRegex = this.prefersDarkMode ? /dark/i : /light/i
-          const keys = Object.keys(allPalettes)
+          const paletteSelection = Object.keys(stylePalettes).length > 0
+            ? stylePalettes
+            : useInstanceStore().palettesIndex
+          const keys = Object.keys(paletteSelection)
           return keys.find((x) => matchRegex.test(x)) ?? keys[0]
         })()
 
