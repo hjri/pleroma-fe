@@ -36,11 +36,17 @@
           :aria-expanded="showTimelines ? 'true' : 'false'"
           @click="toggleTimelines"
         >
-          <FAIcon
-            class="timelines-chevron"
-            fixed-width
-            :icon="showTimelines ? 'chevron-up' : 'chevron-down'"
-          />
+          <button
+            aria-hidden="1"
+            tabindex="-1"
+            @click="toggleTimelines"
+          >
+            <FAIcon
+              class="timelines-chevron"
+              fixed-width
+              :icon="showTimelines ? 'chevron-up' : 'chevron-down'"
+            />
+          </button>
         </NavigationEntry>
         <div
           v-show="showTimelines"
@@ -79,11 +85,17 @@
               icon="wrench"
             />
           </router-link>
-          <FAIcon
-            class="timelines-chevron"
-            fixed-width
-            :icon="showLists ? 'chevron-up' : 'chevron-down'"
-          />
+          <button
+            aria-hidden="1"
+            tabindex="-1"
+            @click="toggleLists"
+          >
+            <FAIcon
+              class="timelines-chevron"
+              fixed-width
+              :icon="showLists ? 'chevron-up' : 'chevron-down'"
+            />
+          </button>
         </NavigationEntry>
         <div
           v-show="showLists"
@@ -118,11 +130,17 @@
               icon="wrench"
             />
           </router-link>
-          <FAIcon
-            class="timelines-chevron"
-            fixed-width
-            :icon="showBookmarkFolders ? 'chevron-up' : 'chevron-down'"
-          />
+          <button
+            aria-hidden="1"
+            tabindex="-1"
+            @click="toggleBookmarkFolders"
+          >
+            <FAIcon
+              class="timelines-chevron"
+              fixed-width
+              :icon="showBookmarkFolders ? 'chevron-up' : 'chevron-down'"
+            />
+          </button>
         </NavigationEntry>
         <div
           v-show="showBookmarkFolders"
