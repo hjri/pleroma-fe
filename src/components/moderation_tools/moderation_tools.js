@@ -87,10 +87,12 @@ const ENTRIES = [
   },
   {
     check: 'action:disable_mfa',
+    conditions: ['property:local'],
     label: 'user_card.admin_menu.disable_mfa',
   },
   {
     check: 'action:require_password_change',
+    conditions: ['property:local'],
     label: 'user_card.admin_menu.require_password_change',
   },
   {

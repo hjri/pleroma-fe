@@ -653,9 +653,8 @@ describe('Users store', () => {
           /* 8 */ vi.spyOn(useChatsStore(), 'startFetching'),
           /* 9 */ vi.spyOn(useListsStore(), 'startFetching'),
           /* 10 */ vi.spyOn(useAnnouncementsStore(), 'startFetching'),
-          /* 11 */ vi.spyOn(useBookmarkFoldersStore(), 'startFetching'),
-          /* 12 */ vi.spyOn(useFollowRequestsStore(), 'startFetching'),
-          /* 13 */ vi.spyOn(useStreamingStore(), 'initSocket'),
+          /* 11 */ vi.spyOn(useFollowRequestsStore(), 'startFetching'),
+          /* 12 */ vi.spyOn(useStreamingStore(), 'initSocket'),
         ]
 
         spies.forEach((spy) => {
@@ -854,8 +853,7 @@ describe('Users store', () => {
           /* 9 */ vi.spyOn(useListsStore(), 'startFetching'),
           /* 10 */ vi.spyOn(useChatsStore(), 'startFetching'),
           /* 11 */ vi.spyOn(useAnnouncementsStore(), 'startFetching'),
-          /* 12 */ vi.spyOn(useBookmarkFoldersStore(), 'startFetching'),
-          /* 13 */ vi.spyOn(useFollowRequestsStore(), 'startFetching'),
+          /* 11 */ vi.spyOn(useFollowRequestsStore(), 'startFetching'),
         ]
 
         spies.forEach((spy) => {

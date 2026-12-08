@@ -30,7 +30,7 @@
           class="mention-link"
           :content="mention.content"
           :url="mention.url"
-        /><template v-if="mention.index === mentionsExtra.length - 1">
+        /><template v-if="mention.index === extraMentions.length - 1">
           {{ ' ' }}
         </template>
       </template>

@@ -243,7 +243,6 @@ const Notifications = {
           this.seenToDisplayCount + 20,
           seenCount,
         )
-        return
       } else if (this.seenToDisplayCount > seenCount) {
         this.seenToDisplayCount = seenCount
       }

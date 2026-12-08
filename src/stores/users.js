@@ -680,7 +680,10 @@ export const useUsersStore = defineStore('users', {
         }
 
         useListsStore().startFetching()
-        useBookmarkFoldersStore().startFetching()
+
+        if (useInstanceCapabilitiesStore().pleromaBookmarkFoldersAvailable) {
+          useBookmarkFoldersStore().startFetching()
+        }
 
         if (user.locked) {
           useFollowRequestsStore().startFetching()
