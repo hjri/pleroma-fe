@@ -40,8 +40,7 @@ const setSettings = async () => {
   const locale = settings?.interfaceLanguage || 'en'
   i18n.locale = locale
   const notificationsNativeArray = Object.entries(
-    settings?.notificationNative ||
-      INSTANCE_DEFAULT_CONFIG.notificationNative,
+    settings?.notificationNative || INSTANCE_DEFAULT_CONFIG.notificationNative,
   )
   state.webPushAlwaysShowNotifications =
     settings?.webPushAlwaysShowNotifications
