@@ -1,10 +1,10 @@
 .profile-tab {
   // overriding global for better look
-  .setting-section.profile-edit {
-    margin: 0;
+  .setting-section {
+    margin: 1.2em;
 
-    h2 {
-      margin-left: 1rem;
+    &.profile-edit {
+      margin: 0;
     }
 
     .user-card {
