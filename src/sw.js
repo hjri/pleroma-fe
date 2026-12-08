@@ -36,14 +36,15 @@ function getWindowClients() {
 
 const setSettings = async () => {
   const piniaState = await storage.getItem('pinia-local-sync_config')
-  const locale = piniaState.prefsStorage.simple.interfaceLanguage || 'en'
+  const settings = piniaState?.prefsStorage?.simple
+  const locale = settings?.interfaceLanguage || 'en'
   i18n.locale = locale
   const notificationsNativeArray = Object.entries(
-    piniaState.prefsStorage.simple.notificationNative ||
+    settings?.notificationNative ||
       INSTANCE_DEFAULT_CONFIG.notificationNative,
   )
   state.webPushAlwaysShowNotifications =
-    piniaState.prefsStorage.simple.webPushAlwaysShowNotifications
+    settings?.webPushAlwaysShowNotifications
 
   state.allowedNotificationTypes = new Set(
     notificationsNativeArray
