@@ -65,7 +65,7 @@ const TimelineMenu = {
     timelineName() {
       const route = this.$route.name
       if (route === 'tag-timeline') {
-        return '#' + this.$route.params.tag
+        return '#' + this.$route.params.id
       }
       if (route === 'lists-timeline') {
         return useListsStore().findListTitle(this.$route.params.id)
