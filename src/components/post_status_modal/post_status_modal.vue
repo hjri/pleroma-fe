@@ -15,6 +15,7 @@
       <PostStatusForm
         class="panel-body"
         v-bind="params"
+        :key="params"
         :closeable="true"
         @posted="resetAndClose"
         @draft-done="resetAndClose"
